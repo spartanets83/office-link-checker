@@ -1,0 +1,43 @@
+# Секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Данные и журналы
+*.log
+*.log.*
+*.db
+*.sqlite*
+*.dump
+nohup.out*
+*.bak
+*.bak-*
+*.orig
+
+# Система и IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Сборка
+build/
+dist/
+*.spec
+*.exe
